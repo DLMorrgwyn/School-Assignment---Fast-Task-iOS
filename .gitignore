@@ -1,0 +1,26 @@
+# Xcode / generated build output
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+.DS_Store
+__MACOSX/
+*.hmap
+*.ipa
+*.xcarchive
+# Credentials / local runtime files
+.env
+.env.*
+!.env.example
+local.settings.json
+**/local.settings.json
+*.p12
+*.p8
+*.mobileprovision
+*.cer
+# Java build products if backend is later incorporated
+target/
+.gradle/
